@@ -29,7 +29,7 @@ export default function Hero() {
 
           <p className="mt-5 max-w-xl text-base text-slate-300 sm:text-lg">
             Una comunidad, miles de historias por vivir. Encuentra tu lugar entre las estrellas con
-            LATAM ORG.
+            La Taberna.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">

@@ -39,9 +39,9 @@ export default function Footer() {
         <div className="grid gap-10 py-12 sm:grid-cols-2 lg:grid-cols-3">
           <div>
             <Link to="/" className="flex items-center gap-3">
-              <img src={logoImage} alt="Logo LATAM ORG" className="h-11 w-11 object-contain" />
+              <img src={logoImage} alt="Logo La Taberna" className="h-11 w-11 object-contain" />
               <div className="leading-tight">
-                <p className="text-lg font-bold tracking-wide text-white">LATAM ORG</p>
+                <p className="text-lg font-bold tracking-wide text-white">LA TABERNA</p>
                 <p className="text-[10px] font-medium uppercase tracking-[0.25em] text-slate-400">
                   Star Citizen
                 </p>
@@ -102,14 +102,14 @@ export default function Footer() {
 
         <div className="border-t border-white/10 py-6">
           <p className="max-w-4xl text-xs leading-relaxed text-slate-500">
-            LATAM ORG es una comunidad de fans no oficial y no está afiliada a Cloud Imperium
+            La Taberna es una comunidad de fans no oficial y no está afiliada a Cloud Imperium
             Games. Star Citizen®, Roberts Space Industries® y Cloud Imperium® son marcas
             registradas de Cloud Imperium Rights LLC. Todo el contenido que no sea de nuestra
             autoría pertenece a sus respectivos dueños.
           </p>
           <div className="mt-5 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <p className="text-xs text-slate-500">
-              © {new Date().getFullYear()} LATAM ORG. Todos los derechos reservados.
+              © {new Date().getFullYear()} La Taberna. Todos los derechos reservados.
             </p>
             <button
               type="button"

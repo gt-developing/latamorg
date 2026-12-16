@@ -24,7 +24,7 @@ const features = [
   },
   {
     icon: FiStar,
-    title: 'LATAM ORG',
+    title: 'LA TABERNA',
     text: 'Una organización hispanohablante que une a jugadores de toda Latinoamérica.',
   },
 ]
