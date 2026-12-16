@@ -17,7 +17,7 @@ const communityCards = [
   {
     icon: FaDiscord,
     title: 'Conecta en Discord',
-    text: 'Únete a nuestras conversaciones, organiza tus sesiones y mantente al tanto de lo que ocurre en LATAM ORG.',
+    text: 'Únete a nuestras conversaciones, organiza tus sesiones y mantente al tanto de lo que ocurre en La Taberna.',
   },
 ]
 
@@ -25,8 +25,8 @@ export default function Comunidad() {
   return (
     <main className="px-global pb-20">
       <SEO
-        title="Comunidad de Star Citizen en español | LATAM Org"
-        description="Únete a la comunidad hispanohablante de Star Citizen de LATAM Org, organiza tus sesiones y comparte aventuras con jugadores de toda Latinoamérica."
+        title="Comunidad de Star Citizen en español | La Taberna"
+        description="Únete a la comunidad hispanohablante de Star Citizen de La Taberna, organiza tus sesiones y comparte aventuras con jugadores de toda Latinoamérica."
       />
       <div className="mx-auto max-w-5xl">
         <header className="py-16 text-center sm:py-20">
@@ -67,7 +67,7 @@ export default function Comunidad() {
         </section>
 
         <section className="mt-12 rounded-2xl border border-accent/30 bg-accent/5 p-6 sm:p-10">
-          <h2 className="text-2xl font-bold text-white">Descubre más de LATAM ORG</h2>
+          <h2 className="text-2xl font-bold text-white">Descubre más de La Taberna</h2>
           <p className="mt-3 max-w-2xl leading-relaxed text-slate-300">
             Revisa nuestra historia y conoce los principios que nos ayudan a crecer como
             organización.

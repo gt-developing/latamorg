@@ -43,8 +43,8 @@ export default function Nosotros() {
   return (
     <main className="px-global pb-20">
       <SEO
-        title="Sobre LATAM Org | Organización de Star Citizen"
-        description="Conoce la historia, los departamentos y la estructura democrática de LATAM Org, una organización latinoamericana de Star Citizen."
+        title="Sobre La Taberna | Organización de Star Citizen"
+        description="Conoce la historia, los departamentos y la estructura democrática de La Taberna, una organización latinoamericana de Star Citizen."
       />
       <div className="mx-auto max-w-5xl">
         {/* Encabezado + introducción */}
@@ -54,7 +54,7 @@ export default function Nosotros() {
             Nuestra historia
           </h1>
           <p className="mt-6 max-w-3xl text-lg leading-relaxed text-slate-300 sm:text-xl">
-            LATAM propone un campo de juego único para jugadores de América Latina, los cuales
+            La Taberna propone un campo de juego único para jugadores de América Latina, los cuales
             más allá de sus múltiples nacionalidades, personalidades, tradiciones y costumbres se
             emparejan en un clima de pleno entendimiento, aprendizaje, formación de talentos y
             desarrollo de sistemas de organización y transparencia. El clima distendido, la
@@ -103,7 +103,7 @@ export default function Nosotros() {
             <SectionIcon icon={FaVoteYea} />
             <h2 className="mt-5 text-xl font-bold text-white">Estructura democrática</h2>
             <p className="mt-3 leading-relaxed text-slate-400">
-              La estructura jerárquica de LATAM es democrática: se realizan elecciones anuales y
+              La estructura jerárquica de La Taberna es democrática: se realizan elecciones anuales y
               los tres jugadores con más votos pasan a formar parte del alto mando. Desde ahí,
               definen quiénes serán las cabezas de cada departamento, y estos líderes
               departamentales organizan con autonomía las funciones y regulaciones dentro de su
@@ -130,7 +130,7 @@ export default function Nosotros() {
                 <h2 className="text-xl font-bold text-white">Tu voz cuenta</h2>
               </div>
               <p className="mt-4 leading-relaxed text-slate-300">
-                En LATAM las ideas de todos sus integrantes son escuchadas, discutidas y tomadas en
+                En La Taberna las ideas de todos sus integrantes son escuchadas, discutidas y tomadas en
                 cuenta. Esto garantiza una óptima comunicación entre nosotros y fortalece la
                 relación, lo que se traduce en mejores resultados durante el juego. Los rangos son
                 exclusivos de las fuerzas militares por la naturaleza de la misma.

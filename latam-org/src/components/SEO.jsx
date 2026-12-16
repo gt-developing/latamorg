@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
 
 const DEFAULT_DESCRIPTION =
-  'LATAM Org: comunidad hispanohablante de Star Citizen con guías y un espacio para compartir aventuras en el universo.'
+  'La Taberna: comunidad hispanohablante de Star Citizen con guías y un espacio para compartir aventuras en el universo.'
 const DEFAULT_IMAGE = '/logo.png'
 
 function setMeta(name, content, attribute = 'name') {
@@ -25,7 +25,7 @@ function setLink(rel, href) {
 }
 
 export default function SEO({
-  title = 'LATAM Org | Comunidad de Star Citizen',
+  title = 'La Taberna | Comunidad de Star Citizen',
   description = DEFAULT_DESCRIPTION,
   type = 'website',
   image = DEFAULT_IMAGE,
@@ -46,7 +46,7 @@ export default function SEO({
     setMeta('og:type', type, 'property')
     setMeta('og:url', canonicalUrl, 'property')
     setMeta('og:image', imageUrl, 'property')
-    setMeta('og:site_name', 'LATAM Org', 'property')
+    setMeta('og:site_name', 'La Taberna', 'property')
     setMeta('og:locale', 'es_ES', 'property')
     setMeta('twitter:card', 'summary_large_image')
     setMeta('twitter:title', title)
@@ -64,7 +64,7 @@ export default function SEO({
       structuredData || {
         '@context': 'https://schema.org',
         '@type': 'Organization',
-        name: 'LATAM Org',
+        name: 'La Taberna',
         url: siteUrl,
         logo: imageUrl,
         description: DEFAULT_DESCRIPTION,

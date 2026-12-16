@@ -62,8 +62,8 @@ export default function ContentListPage() {
   return (
     <main className="px-global py-12">
       <SEO
-        title={`${label}s de Star Citizen en español | LATAM Org`}
-        description={`Explora las ${label.toLowerCase()}s de LATAM Org sobre Star Citizen: contenido práctico y recursos para la comunidad hispanohablante.`}
+        title={`${label}s de Star Citizen en español | La Taberna`}
+        description={`Explora las ${label.toLowerCase()}s de La Taberna sobre Star Citizen: contenido práctico y recursos para la comunidad hispanohablante.`}
       />
       <header className="mb-8">
         <p className="text-xs font-medium uppercase tracking-widest text-accent">{label}s</p>

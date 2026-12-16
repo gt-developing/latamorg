@@ -36,8 +36,8 @@ export default function ContentPage() {
   return (
     <main className="px-global py-12">
       <SEO
-        title={`${item.title} | LATAM Org`}
-        description={item.description || `Lee ${item.title} en LATAM Org, comunidad hispanohablante de Star Citizen.`}
+        title={`${item.title} | La Taberna`}
+        description={item.description || `Lee ${item.title} en La Taberna, comunidad hispanohablante de Star Citizen.`}
         type="article"
         image={item.image}
         structuredData={{
@@ -52,7 +52,7 @@ export default function ContentPage() {
           },
           publisher: {
             '@type': 'Organization',
-            name: 'LATAM Org',
+            name: 'La Taberna',
             logo: {
               '@type': 'ImageObject',
               url: `${window.location.origin}/logo.png`,

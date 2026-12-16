@@ -18,9 +18,9 @@ export default function Header() {
       <div className="px-global flex w-full flex-wrap items-center gap-x-8 gap-y-3 py-3">
         {/* Logo + marca (extremo izquierdo) */}
         <Link to="/" className="flex shrink-0 items-center gap-3">
-          <img src={logoImage} alt="Logo LATAM ORG" className="h-11 w-11 object-contain" />
+          <img src={logoImage} alt="Logo La Taberna" className="h-11 w-11 object-contain" />
           <div className="leading-tight">
-            <p className="text-lg font-bold tracking-wide text-white">LATAM ORG</p>
+            <p className="text-lg font-bold tracking-wide text-white">LA TABERNA</p>
             <p className="text-[10px] font-medium uppercase tracking-[0.25em] text-slate-400">
               Star Citizen
             </p>
